@@ -1,0 +1,43 @@
+# 每天抓一次 GitHub 上的專案和部落格的文章，更新 data/。內容沒變就什麼都不做。
+name: 更新專案和筆記
+
+on:
+  schedule:
+    - cron: '23 20 * * *' # 台灣時間每天早上 4:23
+  workflow_dispatch: #      也可以到 Actions 頁面手動跑
+
+permissions:
+  contents: write # 把更新後的 data/ 推回來
+  pages: write #    請 GitHub Pages 重新發布（用 GITHUB_TOKEN 推的 commit 不會自動觸發）
+
+concurrency:
+  group: sync
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: 抓最新的清單
+        run: node tools/sync.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: 有變才 commit
+        id: commit
+        run: |
+          if [ -z "$(git status --porcelain -- data)" ]; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/repos.json data/posts.json
+          git commit -m '更新專案和筆記'
+          git push
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+
+      - name: 重新發布網站
+        if: steps.commit.outputs.changed == 'true'
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+        env:
+          GH_TOKEN: ${{ github.token }}

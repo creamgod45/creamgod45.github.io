@@ -1,0 +1,245 @@
+{
+  "owner": "creamgod45",
+  "repos": [
+    {
+      "name": "CGWebFramework",
+      "language": "PHP",
+      "pushed": "2026-12-23"
+    },
+    {
+      "name": "FoilaRPG",
+      "language": "Java",
+      "pushed": "2026-12-22"
+    },
+    {
+      "name": "CGInvisibleItemFrame",
+      "description": "Fix errors about InvisibleItemFrame and PlotSquared",
+      "language": "Java",
+      "pushed": "2026-12-22"
+    },
+    {
+      "name": "DynamicShop3",
+      "description": "Minecraft/ GUI admin shop with unique features. update support folia 26.3",
+      "language": "Java",
+      "fork": true,
+      "pushed": "2026-12-21"
+    },
+    {
+      "name": "LanguageManage",
+      "description": "Jetbrain 插件在地化語言管理系統，對於語言文本校對與管理一致化的工具插件",
+      "language": "Kotlin",
+      "pushed": "2026-12-15"
+    },
+    {
+      "name": "cgimager",
+      "description": "測試範例專案實際開發的遇到的問題範例(分享檔案的文章網站)",
+      "language": "Rust",
+      "pushed": "2026-12-15"
+    },
+    {
+      "name": "CGWebFrameworkRust-starter",
+      "description": "優化對於 livewire 過重的請求結構，並且透過設計簡化請求的html過大問題還有需要進行 diff DOM Morphing 任務",
+      "language": "Rust",
+      "pushed": "2026-12-14"
+    },
+    {
+      "name": "BoarderLess",
+      "description": "無邊際思考設計、創意發想",
+      "language": "Kotlin",
+      "pushed": "2026-12-14"
+    },
+    {
+      "name": "tera",
+      "description": "Rust Tera Template Markup Language PSI jetbrain IDE plugin; support laravel rust MiniJinja template",
+      "language": "Kotlin",
+      "fork": true,
+      "pushed": "2026-12-08"
+    },
+    {
+      "name": "FilesKmp",
+      "description": "Kotlin multiplatform files manager",
+      "language": "Kotlin",
+      "pushed": "2026-12-07"
+    },
+    {
+      "name": "CGWebFrameworkRust",
+      "description": "CGWebFrameworkRust-starter 的參考實作 demo 案例將會顯示實際部署後的功能與效能專案評量",
+      "language": "Rust",
+      "pushed": "2026-12-03"
+    },
+    {
+      "name": "ConsoleApp",
+      "description": "KMP 範例 UI",
+      "language": "Kotlin",
+      "pushed": "2026-09-24"
+    },
+    {
+      "name": "FastAPI-ComsoleApp-example-api-server",
+      "description": "範例 API 伺服器用於提供 faker 資料連絡",
+      "language": "Python",
+      "pushed": "2026-09-23"
+    },
+    {
+      "name": "CGCloud",
+      "language": "JavaScript",
+      "pushed": "2026-08-24"
+    },
+    {
+      "name": "webrtc",
+      "description": "WEBRTC",
+      "language": "JavaScript",
+      "pushed": "2026-08-06"
+    },
+    {
+      "name": "TeamChatUP-Wiki",
+      "pushed": "2026-04-05"
+    },
+    {
+      "name": "TeamChatUP-swift",
+      "language": "Swift",
+      "pushed": "2026-04-03"
+    },
+    {
+      "name": "CGfastapi-model-example",
+      "language": "Python",
+      "pushed": "2026-03-21"
+    },
+    {
+      "name": "github-app-pr-bot",
+      "language": "TypeScript",
+      "pushed": "2026-01-09"
+    },
+    {
+      "name": "CGDownloader",
+      "language": "C#",
+      "pushed": "2025-11-28"
+    },
+    {
+      "name": "JsonViewer",
+      "description": "Website Json Viewer tool 支援 巢狀 json 文字解包、unicode 轉換、左右編輯器預覽、格式化",
+      "language": "HTML",
+      "pushed": "2025-09-15"
+    },
+    {
+      "name": "NoteAPP",
+      "description": "Design by InstantCoder Version 2.0.0 Author CreamGod45 儲存於本地 localstorage NoteAPP",
+      "language": "TypeScript",
+      "pushed": "2025-04-23"
+    },
+    {
+      "name": "CGLaravel",
+      "description": "第一次學習 Laravel 框架新手上工",
+      "language": "PHP",
+      "pushed": "2024-12-02"
+    },
+    {
+      "name": "TimeCalculate",
+      "description": "計算消耗多少時間簡單程式",
+      "language": "JavaScript",
+      "pushed": "2024-05-28"
+    },
+    {
+      "name": "CGPHP",
+      "description": "異想天開沒事幹寫的框架 跟 Java 結構類似",
+      "language": "PHP",
+      "pushed": "2024-05-18"
+    },
+    {
+      "name": "CGRPGCore",
+      "description": "RPG系統，Spigot Java 標準化類別庫。",
+      "language": "Java",
+      "pushed": "2023-12-18"
+    },
+    {
+      "name": "remoteWebServer",
+      "description": "遠端加載伺服器系統",
+      "language": "CSS",
+      "pushed": "2023-09-26"
+    },
+    {
+      "name": "remoteWebClient",
+      "description": "遠端加載頁面系統",
+      "language": "CSS",
+      "pushed": "2023-09-26"
+    },
+    {
+      "name": "CGRandomDrop",
+      "description": "CGRandomDrop",
+      "language": "Java",
+      "pushed": "2023-02-10"
+    },
+    {
+      "name": "HAIYAA",
+      "description": "you see that",
+      "language": "HTML",
+      "pushed": "2023-02-07"
+    },
+    {
+      "name": "CGSCRIPT",
+      "description": "腳本語言系統(範例)",
+      "language": "Java",
+      "pushed": "2023-02-06"
+    },
+    {
+      "name": "ChatRoom_zeitfrei.tw",
+      "description": "https://chat.zeitfrei.tw",
+      "pushed": "2022-09-18"
+    },
+    {
+      "name": "CGCommandTOGui2",
+      "description": "Minecraft 插件 用於把介面執行操作對象",
+      "language": "Java",
+      "pushed": "2022-09-18"
+    },
+    {
+      "name": "CGUtils",
+      "description": "Minecraft Server utils features tools",
+      "language": "Java",
+      "pushed": "2021-10-27"
+    },
+    {
+      "name": "WTDB_PHP",
+      "description": "Wireless two-dimensional barcode app",
+      "pushed": "2021-04-14"
+    },
+    {
+      "name": "php_screenshot",
+      "language": "PHP",
+      "pushed": "2020-12-01"
+    },
+    {
+      "name": "project_system",
+      "description": "專案討論系統",
+      "language": "PHP",
+      "pushed": "2020-04-17"
+    },
+    {
+      "name": "skill-games",
+      "description": "第41屆",
+      "language": "PHP",
+      "pushed": "2020-04-07"
+    },
+    {
+      "name": "Java-Hello_World",
+      "language": "Java",
+      "pushed": "2020-02-08"
+    },
+    {
+      "name": "msjcraft",
+      "description": "MaoShinaJe css public project",
+      "language": "CSS",
+      "pushed": "2019-05-01"
+    },
+    {
+      "name": "Notification-js",
+      "language": "JavaScript",
+      "pushed": "2019-03-03"
+    },
+    {
+      "name": "PHP-short-dissertation",
+      "description": "PHP之動態網頁實作淺談",
+      "language": "PHP",
+      "pushed": "2018-11-17"
+    }
+  ]
+}
