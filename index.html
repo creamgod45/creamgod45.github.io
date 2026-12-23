@@ -1,117 +1,292 @@
-<!DOCTYPE html>
-<html lang="zh_tw">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta http-equiv="X-UA-Compatible" content="ie=edge">
-        <title>CreamGod45</title>
-        <link rel="stylesheet" href="assets/css/material.min.css" />
-        <link rel="stylesheet" href="assets/css/font-face.css" />
-        <link rel="stylesheet" href="assets/scss/index.css" />
-        <script src="assets/js/material.min.js" /></script>
-    </head>
-	<style>
-	
-        .demo-card-square > .mdl-card__title {
-            color: #fff;
-            background-image:  url('assets/images/author.jpg');
-            background-size: contain;
-            background-repeat: no-repeat;
-            background-position: center;
-        }
-		.mdl-card__title-text{
-            color: black;
-        }
-		.demo-card-square.mdl-card {
-            width: 220px;
-            height: 320px;
-        }
-	</style>
-    <body>
-        <div class="mdl-layout mdl-js-layout mdl-layout--fixed-header demo-layout-transparent">
-          <header class="mdl-layout__header transparent">
-            <div class="mdl-layout__header-row">
-              <span class="mdl-layout-title mj">CreamGod45 Blog 個人部落格</span>
-              <div class="mdl-layout-spacer"></div>
-              <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable
-                          mdl-textfield--floating-label mdl-textfield--align-right">
-                <label class="mdl-button mdl-js-button mdl-button--icon"
-                       for="waterfall-exp">
-                  <i class="material-icons">search</i>
-                </label>
-                <div class="mdl-textfield__expandable-holder">
-                  <input class="mdl-textfield__input mj" type="text" name="sample" id="waterfall-exp" placeholder="搜尋文章">
-                </div>
-              </div>              
-            </div>
-            <div class="mdl-layout__tab-bar mdl-js-ripple-effect transparent">
-              <a href="#scroll-tab-1" class="mdl-layout__tab mj is-active">首頁</a>
-              <a href="#scroll-tab-2" class="mdl-layout__tab mj">MSJcraft</a>
-              <a href="#scroll-tab-3" class="mdl-layout__tab mj">Notification-js</a>
-              <a href="#scroll-tab-4" class="mdl-layout__tab mj">Shoper-Creamgod45</a>
-              <a href="#scroll-tab-5" class="mdl-layout__tab mj">PHP-short-dissertation</a>
-            </div>
-          </header>
-          <main class="mdl-layout__content">
-            <section class="mdl-layout__tab-panel is-active" id="scroll-tab-1">
-              <div class="page-content">
-                <div class="mdl-grid">
-                    <div class="mdl-cell mdl-cell--2-col">
-                        <div class="author_card">                            
-                            <div class="demo-card-square mdl-card mdl-shadow--2dp">
-                              <div class="mdl-card__title mdl-card--expand">
-                                <h2 class="mdl-card__title-text">CreamGod45</h2>
-                              </div>
-                              <div class="mdl-card__supporting-text mj">
-                                    『我是一個平凡的高中生，我喜歡開發網站後端處理。』
-                              </div>
-                              <div class="mdl-card__actions mdl-card--border">
-                                <a id="tt1" href="./" class="mdl-button mdl-button--colored mdl-js-button mdl-js-ripple-effect">
-                                  關於我
-                                </a>
-                                <div class="mdl-tooltip mj mdl-tooltip--right" data-mdl-for="tt1">前往連接</div>
-                                
-                              </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="mdl-cell mdl-cell--6-col">
-						<script src="https://plugins.jetbrains.com/assets/scripts/mp-widget.js"></script>
-						<script>
-						  // Please, replace #yourelement with a real element id on your webpage
-						  MarketplaceWidget.setupMarketplaceWidget('card', 32901, "#yourelement");
-						</script>
-						<div id="yourelement"></div>
-					</div>
-                    <div class="mdl-cell mdl-cell--4-col"></div>
-                </div>
-              </div>
-            </section>
-            <section class="mdl-layout__tab-panel" id="scroll-tab-2">
-              <div class="page-content"></div>
-            </section>
-            <section class="mdl-layout__tab-panel" id="scroll-tab-3">
-              <div class="page-content">
+<!doctype html>
+<html lang="zh-Hant-TW" class="no-js" data-fx="on" data-flavour="taro">
+<head>
+  <meta charset="utf-8">
+  <!-- 嚴格的 CSP：只准載入這個網站自己的檔案，沒有 inline script / style，也沒有第三方 -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>CreamGod45｜沒有邊的畫布</title>
+  <meta name="description" content="CreamGod45 做的工具、框架和 Minecraft 外掛，用一條奶油串在一張沒有邊的畫布上。">
+  <meta name="theme-color" content="#79608e">
+  <link rel="canonical" href="https://creamgod45.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:site_name" content="CreamGod45">
+  <meta property="og:title" content="CreamGod45｜沒有邊的畫布">
+  <meta property="og:description" content="往下捲，奶油會一路擠過我做的東西；拉遠看，就知道它在寫什麼。">
+  <meta property="og:url" content="https://creamgod45.github.io/">
+  <meta property="og:image" content="https://creamgod45.github.io/img/og.jpg?v=1">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="紫色畫布上用奶油擠出來的 CreamGod45，旁邊有便條、餅乾、方糖草莓和一顆櫻桃">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- 跟部落格同一個圖示。圖檔要放在這個 repo 裡：部落格的主機不讓別的網站直接連它的圖 -->
+  <link rel="icon" href="img/icon.gif" type="image/gif">
+  <link rel="apple-touch-icon" href="img/icon.gif">
+  <link rel="preload" href="assets/fonts/cream-round.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script src="assets/js/boot.js"></script>
+  <script type="module" src="assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要內容</a>
 
-              </div>
-            </section>
-            <section class="mdl-layout__tab-panel" id="scroll-tab-4">
-              <div class="page-content">
+  <!-- 3D 奶油：assets/js/cream/。沒有 3D 的時候，每一站改放 img/stops/ 裡的圖 -->
+  <canvas class="cream" data-cream aria-hidden="true"></canvas>
 
-              </div>
-            </section>
-            <section class="mdl-layout__tab-panel" id="scroll-tab-5">
-              <div class="page-content">
+  <header class="bar">
+    <a class="pill bar__home" href="#top">CreamGod45</a>
+    <nav class="pill bar__nav" aria-label="主要導覽">
+      <a href="#boarderless" data-spy="boarderless language framework minecraft">作品</a>
+      <a href="#works" data-spy="works">全部專案</a>
+      <a href="#pits" data-spy="pits">踩過的坑</a>
+      <a href="#notes" data-spy="notes">筆記</a>
+      <a href="#about" data-spy="about contact">關於</a>
+      <a href="https://github.com/creamgod45" target="_blank" rel="noopener noreferrer">GitHub<span class="sr">（另開新分頁）</span></a>
+    </nav>
+    <div class="bar__tools">
+      <button class="pill needs-3d" type="button" data-map-open>拉遠看</button>
+      <button class="pill bar__flavour" type="button" popovertarget="flavours" aria-label="換畫布的口味"><i class="dab" aria-hidden="true"></i><span data-flavour-name>芋頭</span></button>
+      <button class="pill bar__menu" type="button" popovertarget="menu">選單</button>
+    </div>
+  </header>
 
-              </div>
-            </section>
-            <section class="mdl-layout__tab-panel" id="scroll-tab-6">
-              <div class="page-content">
+  <div class="sheet menu" id="menu" popover>
+    <nav aria-label="選單">
+      <a href="#boarderless">作品</a>
+      <a href="#works">全部專案</a>
+      <a href="#pits">踩過的坑</a>
+      <a href="#notes">筆記</a>
+      <a href="#about">關於</a>
+      <a href="https://github.com/creamgod45" target="_blank" rel="noopener noreferrer">GitHub<span class="sr">（另開新分頁）</span></a>
+    </nav>
+  </div>
 
-              </div>
-            </section>
-          </main>
+  <div class="sheet flavours" id="flavours" popover>
+    <h2>畫布的口味</h2>
+    <div class="flavours__list" role="group" aria-label="口味">
+      <button type="button" data-flavour-set="taro"><i class="dab" aria-hidden="true"></i>芋頭</button>
+      <button type="button" data-flavour-set="berry"><i class="dab" aria-hidden="true"></i>草莓</button>
+      <button type="button" data-flavour-set="matcha"><i class="dab" aria-hidden="true"></i>抹茶</button>
+      <button type="button" data-flavour-set="blueberry"><i class="dab" aria-hidden="true"></i>藍莓</button>
+      <button type="button" data-flavour-set="cocoa"><i class="dab" aria-hidden="true"></i>可可</button>
+    </div>
+    <button class="link" type="button" data-fx-toggle>關掉 3D</button>
+  </div>
+
+  <main id="main">
+    <section class="stop stop--hero" id="top" data-stop="hero" aria-labelledby="hero-title">
+      <div class="stop__text">
+        <h1 id="hero-title">讓好奇心，<br>成為下一行程式。</h1>
+        <p class="lead">我是 CreamGod45，在台灣寫程式。這張畫布沒有邊，往下捲，奶油會一路擠過我做的東西；拉遠看，就知道它在寫什麼。</p>
+        <p class="actions">
+          <a class="btn" href="#boarderless">開始擠</a>
+          <a class="link" href="#works">直接看全部專案</a>
+        </p>
+      </div>
+      <img class="stop__still" src="img/stops/hero.webp" width="960" height="800" loading="lazy" decoding="async" alt="擠花袋正在用奶油寫出一個大大的 C">
+    </section>
+
+    <section class="stop" id="boarderless" data-stop="boarderless" aria-labelledby="boarderless-title">
+      <div class="stop__text">
+        <h2 id="boarderless-title">BoarderLess</h2>
+        <p>一張沒有邊的白板。想到什麼先丟上去，之後再連線、分組、畫成圖，不用一開始就想好要放在哪個資料夾。</p>
+        <p>Android、iOS、網頁和桌面版共用同一份 Kotlin。還在開發，邊做邊驗收。</p>
+        <p class="actions">
+          <a class="btn" href="https://github.com/creamgod45/BoarderLess" target="_blank" rel="noopener noreferrer">看原始碼<span class="sr">（另開新分頁）</span></a>
+        </p>
+        <p class="aside needs-3d">那三張便條可以拖拖看，線會跟著走。</p>
+      </div>
+      <img class="stop__still" src="img/stops/boarderless.webp" width="960" height="800" loading="lazy" decoding="async" alt="奶油寫的 r，上面有三張用線連起來的便條：先丟上來、再連起來、慢慢長大">
+    </section>
+
+    <section class="stop" id="language" data-stop="language" aria-labelledby="language-title">
+      <div class="stop__text">
+        <h2 id="language-title">Language&shy;Manager</h2>
+        <p>JetBrains IDE 的外掛。把同一個 key 在每種語言的翻譯併成一列，哪一格還沒翻、哪一個沒人用，一眼就看到。</p>
+        <p>支援 JSON、YAML、Laravel 和 Java 的語言檔。可以請 AI 一次翻最多 100 列，但要你看過差異、按下套用，才會寫進檔案。</p>
+        <p class="actions">
+          <a class="btn" href="https://plugins.jetbrains.com/plugin/32901-languagemanager" target="_blank" rel="noopener noreferrer">到 JetBrains Marketplace 安裝<span class="sr">（另開新分頁）</span></a>
+          <a class="link" href="https://github.com/creamgod45/LanguageManage" target="_blank" rel="noopener noreferrer">原始碼<span class="sr">（另開新分頁）</span></a>
+        </p>
+        <p class="aside">寫 Laravel for Rust 樣板的人，還有另一個外掛 <a href="https://plugins.jetbrains.com/plugin/35612-tera--minijinja-studio" target="_blank" rel="noopener noreferrer">Tera &amp; MiniJinja Studio<span class="sr">（另開新分頁）</span></a>。</p>
+      </div>
+      <img class="stop__still" src="img/stops/language.webp" width="960" height="800" loading="lazy" decoding="async" alt="奶油寫的 e，上面插著各國語言寫著「奶油」的小旗，有一面紅色的還是空白">
+    </section>
+
+    <section class="stop" id="framework" data-stop="framework" aria-labelledby="framework-title">
+      <div class="stop__text">
+        <h2 id="framework-title">CGWeb&shy;Framework</h2>
+        <p>蓋在 Laravel 上的元件框架。按一個按鈕不用另外開一條路由，伺服器只重畫改到的那一塊，其他的動都不動。</p>
+        <p>從 Livewire 出發，想把來回傳的東西變少。PHP 版之外還用 Rust 做了一份，兩邊共用同一套 CSS 和 JavaScript，都還在實驗階段。</p>
+        <p class="actions">
+          <a class="btn" href="https://creamgod45.github.io/CGWebFramework/" target="_blank" rel="noopener noreferrer">看官方文件<span class="sr">（另開新分頁）</span></a>
+          <a class="link" href="https://github.com/creamgod45/CGWebFramework" target="_blank" rel="noopener noreferrer">PHP 版<span class="sr">（另開新分頁）</span></a>
+          <a class="link" href="https://github.com/creamgod45/CGWebFrameworkRust-starter" target="_blank" rel="noopener noreferrer">Rust 版<span class="sr">（另開新分頁）</span></a>
+        </p>
+        <p class="aside">更早的那個叫 <a href="https://github.com/creamgod45/CGPHP" target="_blank" rel="noopener noreferrer">CGPHP<span class="sr">（另開新分頁）</span></a>，介紹寫著「異想天開沒事幹寫的框架」。</p>
+      </div>
+      <img class="stop__still" src="img/stops/framework.webp" width="960" height="800" loading="lazy" decoding="async" alt="奶油寫的 a，上面用五塊餅乾排成一個網頁，其中一塊換成了巧克力口味">
+    </section>
+
+    <section class="stop" id="minecraft" data-stop="minecraft" aria-labelledby="minecraft-title">
+      <div class="stop__text">
+        <h2 id="minecraft-title">Minecraft 外掛</h2>
+        <p>幫伺服器寫的。讓展示框隱形，順便修好它跟 PlotSquared 一起用會出的錯；把指令做成點得到的介面；讓掉落物完全看運氣。</p>
+        <p>最近在寫 FoilaRPG，給 Folia 伺服器用的 RPG 核心，有屬性、職業、技能樹和王。</p>
+        <p class="actions">
+          <a class="btn" href="https://github.com/creamgod45/FoilaRPG" target="_blank" rel="noopener noreferrer">看 FoilaRPG<span class="sr">（另開新分頁）</span></a>
+          <a class="link" href="https://github.com/creamgod45/CGInvisibleItemFrame" target="_blank" rel="noopener noreferrer">隱形展示框<span class="sr">（另開新分頁）</span></a>
+          <a class="link" href="https://github.com/creamgod45/CGCommandTOGui2" target="_blank" rel="noopener noreferrer">指令變介面<span class="sr">（另開新分頁）</span></a>
+          <a class="link" href="https://github.com/creamgod45/CGRandomDrop" target="_blank" rel="noopener noreferrer">隨機掉落<span class="sr">（另開新分頁）</span></a>
+        </p>
+      </div>
+      <img class="stop__still" src="img/stops/minecraft.webp" width="960" height="800" loading="lazy" decoding="async" alt="奶油寫的 m，上面有一顆用方糖一格一格堆出來的草莓">
+    </section>
+
+    <!-- 專案清單：資料在 data/repos.json（GitHub Actions 每天更新）和 data/notes.json（手寫的中文說明） -->
+    <section class="works" id="works" aria-labelledby="works-title">
+      <div class="stop" data-stop="works">
+        <div class="stop__text">
+          <h2 id="works-title">全部專案</h2>
+          <p>字上面每一顆糖粒都是一個專案，顏色是它用的程式語言。<span data-works-note>最近更新的排前面。</span></p>
+          <p class="aside needs-3d">挑一顆糖粒，看看是哪一個。</p>
+          <ul class="langs" data-langs aria-label="程式語言"></ul>
+          <p class="actions"><a class="link" href="https://github.com/creamgod45?tab=repositories" target="_blank" rel="noopener noreferrer">在 GitHub 上看<span class="sr">（另開新分頁）</span></a></p>
         </div>
-      </main>
-    </body>
+        <img class="stop__still" src="img/stops/works.webp" width="960" height="800" loading="lazy" decoding="async" alt="奶油寫的 G，撒滿彩色糖粒">
+      </div>
+      <div class="works__list" data-solid>
+        <div class="works__tools" data-works-tools hidden>
+          <label class="sr" for="find">搜尋專案</label>
+          <input class="field" id="find" type="search" placeholder="找專案，例如 Rust、外掛、聊天" autocomplete="off" spellcheck="false" data-find>
+          <div class="kinds" role="group" aria-label="種類" data-kinds></div>
+        </div>
+        <ul class="repos" data-repos></ul>
+        <p class="works__empty" role="status" data-empty hidden>沒有符合的專案，換個字試試。</p>
+        <p class="actions"><button class="btn" type="button" data-more hidden>顯示全部</button></p>
+      </div>
+    </section>
+
+    <section class="stop stop--pits" id="pits" data-stop="pits" aria-labelledby="pits-title">
+      <div class="stop__text">
+        <h2 id="pits-title">36 個坑</h2>
+        <p>斜槓，是因為每個領域都踩過坑。寫程式、管伺服器、做維運、看遙測、守資安，一格一格，都是真的遇過的問題。</p>
+        <div class="pits">
+          <ol class="waffle" data-waffle>
+            <li data-role="dev"><b>Race condition</b><span>同時改同一份資料，結果看運氣。</span></li>
+            <li data-role="dev"><b>Deadlock</b><span>兩邊都在等對方先放手。</span></li>
+            <li data-role="dev"><b>Cache invalidation</b><span>資料改了，畫面還是舊的。</span></li>
+            <li data-role="dev"><b>N+1 query</b><span>一個頁面，跑了一百次查詢。</span></li>
+            <li data-role="dev"><b>Off-by-one</b><span>迴圈多跑一圈，或少跑一圈。</span></li>
+            <li data-role="dev"><b>Null pointer</b><span>它明明剛剛還在。</span></li>
+            <li data-role="dev"><b>Floating point</b><span>0.1 + 0.2 不等於 0.3。</span></li>
+            <li data-role="dev"><b>Memory leak</b><span>記憶體只進不出，直到當機。</span></li>
+            <li data-role="dev"><b>Encoding mess</b><span>中文變成問號與方塊。</span></li>
+            <li data-role="dev"><b>Timezone bug</b><span>UTC+0 和 UTC+8 差了八小時。</span></li>
+            <li data-role="dev"><b>Merge conflict</b><span>兩個人改了同一行。</span></li>
+            <li data-role="dev"><b>Works on my machine</b><span>在我電腦上明明可以跑。</span></li>
+            <li data-role="sys"><b>Disk full</b><span>df 顯示 100%，log 吃光了磁碟。</span></li>
+            <li data-role="sys"><b>OOM killer</b><span>核心默默殺掉了你的服務。</span></li>
+            <li data-role="sys"><b>SSL expired</b><span>憑證昨天過期，今天才發現。</span></li>
+            <li data-role="sys"><b>SSH lockout</b><span>改完 sshd 設定，把自己鎖在門外。</span></li>
+            <li data-role="sys"><b>DNS propagation</b><span>改好了，剩下的就是等 TTL。</span></li>
+            <li data-role="sys"><b>Forgotten open port</b><span>忘了關的 port，被掃描到了。</span></li>
+            <li data-role="ops"><b>Friday deploy</b><span>週五下午上線，週末在除錯。</span></li>
+            <li data-role="ops"><b>Rollback</b><span>上線失敗，緊急退回上一版。</span></li>
+            <li data-role="ops"><b>Untested backup</b><span>備份天天跑，但從沒還原過。</span></li>
+            <li data-role="ops"><b>Silent cron</b><span>排程默默失敗了三週。</span></li>
+            <li data-role="obs"><b>Alert fatigue</b><span>警報太多，最後沒人再看。</span></li>
+            <li data-role="obs"><b>Log flood</b><span>log 的量比正式資料還大。</span></li>
+            <li data-role="obs"><b>High cardinality</b><span>一個 label 讓時序資料庫爆炸。</span></li>
+            <li data-role="obs"><b>P99 latency</b><span>平均值很漂亮，P99 很難看。</span></li>
+            <li data-role="obs"><b>Trace gap</b><span>請求在第三個服務後消失了。</span></li>
+            <li data-role="obs"><b>Green dashboard</b><span>儀表板全綠，使用者卻在抱怨。</span></li>
+            <li data-role="sec"><b>SQL injection</b><span>一個單引號，打穿了整條查詢。</span></li>
+            <li data-role="sec"><b>XSS</b><span>使用者輸入的腳本，原樣被輸出到頁面。</span></li>
+            <li data-role="sec"><b>Broken access control</b><span>改一下網址裡的 id，就看到別人的資料。</span></li>
+            <li data-role="sec"><b>Leaked secret</b><span>API 金鑰被推上了公開的 repo。</span></li>
+            <li data-role="sec"><b>Default password</b><span>預設密碼，從來沒改過。</span></li>
+            <li data-role="sec"><b>Dependency CVE</b><span>依賴的套件，爆出了高風險漏洞。</span></li>
+            <li data-role="sec"><b>Brute force logs</b><span>auth.log 裡全是陌生 IP 的嘗試。</span></li>
+            <li data-role="sec"><b>Captured the flag</b><span>熬了一整晚，終於拿到那一行 flag。</span></li>
+          </ol>
+          <div class="roles" role="group" aria-label="只看哪一種坑" data-roles hidden>
+            <button type="button" data-role-set="dev">寫程式</button>
+            <button type="button" data-role-set="sys">管伺服器</button>
+            <button type="button" data-role-set="ops">做維運</button>
+            <button type="button" data-role-set="obs">看遙測</button>
+            <button type="button" data-role-set="sec">守資安</button>
+          </div>
+        </div>
+        <p class="pit" data-pit aria-live="polite" hidden></p>
+      </div>
+      <img class="stop__still" src="img/stops/pits.webp" width="960" height="800" loading="lazy" decoding="async" alt="奶油寫的 o">
+    </section>
+
+    <!-- 最新的筆記：data/posts.json，GitHub Actions 每天從部落格抓 -->
+    <section class="stop" id="notes" data-stop="notes" aria-labelledby="notes-title">
+      <div class="stop__text">
+        <h2 id="notes-title">開發筆記</h2>
+        <p>記錄每一次解題，寫在部落格上。舊文保留當時的版本與脈絡。</p>
+        <ol class="posts" data-posts></ol>
+        <p class="actions">
+          <a class="btn" href="https://www.creamgod45.lionfree.net/wordpress/#journal" target="_blank" rel="noopener noreferrer">看全部筆記<span class="sr">（另開新分頁）</span></a>
+          <a class="link" href="https://www.creamgod45.lionfree.net/wordpress/2026-%e7%a0%94%e7%a9%b6%e8%88%87%e5%b0%88%e6%a1%88%e7%b6%93%e6%ad%b7" target="_blank" rel="noopener noreferrer">2026 這一年的研究<span class="sr">（另開新分頁）</span></a>
+        </p>
+      </div>
+      <img class="stop__still" src="img/stops/notes.webp" width="960" height="800" loading="lazy" decoding="async" alt="奶油寫的 d">
+    </section>
+
+    <section class="stop" id="about" data-stop="about" aria-labelledby="about-title">
+      <div class="stop__text">
+        <h2 id="about-title">關於我</h2>
+        <p>2019 年的網站上寫著「我是一個平凡的高中生，我喜歡開發網站後端處理」。後來從 PHP 一路寫到 Kotlin 和 Rust，用起來不順手的工具，就自己做一個。</p>
+        <h3>工作上做過的</h3>
+        <ul class="plain">
+          <li>PHP 和 Laravel 系統的開發、維護、抓蟲和安全性改善</li>
+          <li>把自動化測試從 Katalon 搬到 Playwright，跑在 Docker 和 CI/CD 裡</li>
+          <li>串外部 API、雲端服務和 AI：資料同步、影像辨識、資料擷取</li>
+        </ul>
+        <p class="actions">
+          <a class="btn" href="https://www.creamgod45.lionfree.net/wordpress/%e9%97%9c%e6%96%bc" target="_blank" rel="noopener noreferrer">完整的介紹<span class="sr">（另開新分頁）</span></a>
+        </p>
+      </div>
+      <img class="stop__still" src="img/stops/about.webp" width="960" height="800" loading="lazy" decoding="async" alt="奶油寫的 4">
+    </section>
+
+    <section class="stop stop--contact" id="contact" data-stop="contact" aria-labelledby="contact-title">
+      <div class="stop__text">
+        <h2 id="contact-title">最後放一顆櫻桃</h2>
+        <p>拉遠看，這條奶油寫的就是我的名字。想聊專案或回報問題，在 GitHub 找得到我。</p>
+        <p class="needs-3d">畫布沒有邊，旁邊還很空，換你擠。</p>
+        <p class="actions">
+          <button class="btn needs-3d" type="button" data-map-open>換你擠</button>
+          <a class="link" href="https://github.com/creamgod45" target="_blank" rel="noopener noreferrer">GitHub<span class="sr">（另開新分頁）</span></a>
+          <a class="link" href="https://www.creamgod45.lionfree.net/wordpress/?page_id=20" target="_blank" rel="noopener noreferrer">聯絡方式<span class="sr">（另開新分頁）</span></a>
+          <a class="link" href="https://www.buymeacoffee.com/creamgod45" target="_blank" rel="noopener noreferrer">請我喝咖啡<span class="sr">（另開新分頁）</span></a>
+        </p>
+      </div>
+      <img class="stop__still" src="img/stops/contact.webp" width="1200" height="900" loading="lazy" decoding="async" alt="拉遠看，奶油寫的是 CreamGod45，最後放了一顆櫻桃">
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© 2026 CreamGod45</p>
+    <p>這個網站沒有 cookie、沒有追蹤，也不載入別人的東西。</p>
+    <p>標題字型改自 <a href="https://github.com/justfont/open-huninn-font" target="_blank" rel="noopener noreferrer">jf open 粉圓<span class="sr">（另開新分頁）</span></a>。<a href="https://github.com/creamgod45/creamgod45.github.io" target="_blank" rel="noopener noreferrer">看原始碼<span class="sr">（另開新分頁）</span></a></p>
+  </footer>
+
+  <!-- 拉遠看：標籤由 main.js 擺到 3D 畫面上的位置，空的地方可以自己擠奶油 -->
+  <div class="map" data-map role="dialog" aria-label="拉遠看全名" hidden>
+    <div class="map__labels" data-map-labels></div>
+    <p class="map__hint">在空的地方拖曳，擠一條自己的奶油。點名字就走過去。</p>
+    <p class="map__tools">
+      <button class="btn" type="button" data-map-close>回到網頁</button>
+      <button class="btn btn--quiet" type="button" data-map-clear hidden>刮掉重來</button>
+    </p>
+  </div>
+  <p class="tip" data-tip hidden></p>
+</body>
 </html>

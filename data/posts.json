@@ -1,0 +1,101 @@
+{
+  "posts": [
+    {
+      "date": "2026-10-22",
+      "title": "研究員推翻之前的研究重新發表",
+      "link": "https://www.creamgod45.lionfree.net/wordpress/archives/282",
+      "tags": [
+        "PHP",
+        "安全性",
+        "漏洞",
+        "繁體中文"
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "title": "用 OpenObserve 看清楚一台 VPS（下）：實際使用體驗篇",
+      "link": "https://www.creamgod45.lionfree.net/wordpress/archives/251",
+      "tags": [
+        "DevOps",
+        "安全性",
+        "漏洞",
+        "繁體中文",
+        "遙測",
+        "開源"
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "title": "用 OpenObserve 看清楚一台 VPS（上）：安裝與設定篇",
+      "link": "https://www.creamgod45.lionfree.net/wordpress/archives/248",
+      "tags": [
+        "DevOps",
+        "安全性",
+        "繁體中文",
+        "遙測",
+        "開源",
+        "開發"
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "title": "研究關於 PHP-UP-2026 提到的 CVE-2026-109618、CVE-2026-109619",
+      "link": "https://www.creamgod45.lionfree.net/wordpress/archives/242",
+      "tags": [
+        "PHP",
+        "安全性",
+        "漏洞",
+        "繁體中文",
+        "開發"
+      ]
+    },
+    {
+      "date": "2024-07-24",
+      "title": "2023 Adobe Premiere Pro 繁體中文教學",
+      "link": "https://www.creamgod45.lionfree.net/wordpress/archives/198",
+      "tags": [
+        "繁體中文"
+      ]
+    },
+    {
+      "date": "2022-03-12",
+      "title": "Adobe Premiere Pro 2022 (22.1.2) 繁體中文包 下載",
+      "link": "https://www.creamgod45.lionfree.net/wordpress/archives/159",
+      "tags": [
+        "繁體中文"
+      ]
+    },
+    {
+      "date": "2021-07-23",
+      "title": "Adobe Premiere Pro 2021 繁體中文下載",
+      "link": "https://www.creamgod45.lionfree.net/wordpress/archives/118",
+      "tags": [
+        "繁體中文"
+      ]
+    },
+    {
+      "date": "2021-04-20",
+      "title": "CSS 網頁物件時間線",
+      "link": "https://www.creamgod45.lionfree.net/wordpress/archives/96",
+      "tags": [
+        "開發"
+      ]
+    },
+    {
+      "date": "2020-06-23",
+      "title": "creamgod45 / WTDB_PHP",
+      "link": "https://www.creamgod45.lionfree.net/wordpress/archives/58",
+      "tags": [
+        "開發"
+      ]
+    },
+    {
+      "date": "2020-06-19",
+      "title": "Hello World!!",
+      "link": "https://www.creamgod45.lionfree.net/wordpress/archives/1",
+      "tags": [
+        "廢文"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Editors and OS files (.idea/ holds local paths and machine settings)
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencies (this site has none)
+node_modules/
+
+# Secrets and credentials: never commit these
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Logs
+*.log

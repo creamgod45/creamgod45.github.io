@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-flavour="taro">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>拍靜態圖</title>
+<!-- 沒有 3D 的時候用的圖（img/stops/）、分享用的預覽圖（img/og.jpg），都是從 3D 拍下來的。
+     改了 lettering.js、stops.js 或 toppings.js 之後：在本機開 http://localhost:8000/tools/stills.html ，
+     等圖都出來，按每張下面的檔名存檔，放回 img/ 就好。網站本身不會載入這一頁。 -->
+<link rel="stylesheet" href="../assets/css/main.css">
+<style>
+  main { display: grid; grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr)); gap: 2rem; padding: 2rem; }
+  canvas { position: fixed; left: -9999px; top: 0; }
+  figure { margin: 0; }
+</style>
+<main id="out"></main>
+<script type="module">
+  import { mountCream } from '../assets/js/cream/index.js';
+  import { STOPS } from '../assets/js/cream/stops.js';
+  import { loadProjects, sugarOf } from '../assets/js/projects.js';
+
+  // 404 用的字，跟名字同一套筆畫
+  const LOST = [
+    ['4', 'M126.5 204C104.7 159.9 83.1 115.5 55.6 74C51.1 67.2 42 60 48.4 57C55.2 53.8 63.2 54 71 54C105 54 139.3 56 173.3 56'],
+    ['4', 'M148.6 128C142.8 83.3 137 38.7 131.2 -6'],
+    ['0', 'M318.4 203C270.9 209.8 232.4 156.8 225 100C218.2 47.7 238.4 -3 285.6 -3C333.4 -3 368.2 47.4 375 100C381.2 147.6 360.2 192.4 316.3 202'],
+    ['4', 'M526.5 204C504.7 159.9 483.1 115.5 455.6 74C451.1 67.2 442 60 448.4 57C455.2 53.8 463.2 54 471 54C505 54 539.3 56 573.3 56'],
+    ['4', 'M548.6 128C542.8 83.3 537 38.7 531.2 -6'],
+  ];
+  const style = getComputedStyle(document.documentElement);
+  const flavour = { canvas: [1, 3, 5].map((i) => parseInt(style.getPropertyValue('--canvas').trim().slice(i, i + 2), 16)), shade: style.getPropertyValue('--shade').trim().split(/\s+/).map(Number) };
+  if (flavour.canvas.some(Number.isNaN)) flavour.canvas = style.getPropertyValue('--canvas').match(/[\d.]+/g).slice(0, 3).map(Number);
+
+  const [{ works }] = await Promise.all([loadProjects('../data/'), document.fonts.load('24px "Cream Round"', '先丟上來再連起來慢慢長大奶油')]);
+  const sugar = works.map((w) => sugarOf(w.language));
+
+  async function shoot(name, [w, h], type, goal, options = {}, pose = () => {}) {
+    const canvas = document.createElement('canvas');
+    canvas.style.cssText = `width:${w / devicePixelRatio}px;height:${h / devicePixelRatio}px`;
+    document.body.append(canvas);
+    const cream = mountCream(canvas, { flavour, sugar, still: true, ...options });
+    Object.assign(cream.goal, goal);
+    cream.jump();
+    pose(cream);
+    cream.skipIntro();
+    cream.frame(2.2);
+    const blob = await new Promise((done) => canvas.toBlob(done, type, 0.88));
+    canvas.getContext('webgl2').getExtension('WEBGL_lose_context').loseContext();
+    canvas.remove();
+    const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: name, textContent: `${name}　${Math.round(blob.size / 1024)} KB`, className: 'link' });
+    const figure = document.createElement('figure');
+    figure.append(Object.assign(document.createElement('img'), { src: a.href, width: w, height: h, alt: '' }), a);
+    document.querySelector('#out').append(figure);
+  }
+
+  for (const [t, { id }] of STOPS.entries()) {
+    const last = id === 'contact';
+    await shoot(`${id}.webp`, last ? [1200, 900] : [960, 800], 'image/webp', { t, over: last ? 1 : 0, box: last ? [0.02, 0.03, 0.98, 0.97] : [0.06, 0.1, 0.94, 0.94] });
+  }
+  await shoot('lost.webp', [960, 640], 'image/webp', { t: 0, box: [0.06, 0.1, 0.74, 0.94] }, { strokes: LOST, places: [{ id: 'lost', tip: [531, -6], look: [304, 98, 600, 260], tilt: 34, turn: 0 }] });
+  await shoot('og.jpg', [1200, 630], 'image/jpeg', { t: STOPS.length - 1, over: 1, box: [0.06, 0.07, 0.92, 0.95] }, { still: false }, (cream) => cream.piping.hover([905, 118]));
+  document.title = '拍好了';
+</script>
