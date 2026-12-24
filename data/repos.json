@@ -2,244 +2,440 @@
   "owner": "creamgod45",
   "repos": [
     {
-      "name": "CGWebFramework",
-      "language": "PHP",
+      "name": "MinetopiaVehicles",
+      "description": "A realistic vehicle plugin for your Minecraft server!",
+      "homepage": "https://mtvehicles.nl",
+      "fork": true,
+      "created": "2026-12-23",
       "pushed": "2026-12-23"
     },
     {
       "name": "FoilaRPG",
       "language": "Java",
+      "created": "2026-12-21",
+      "pushed": "2026-12-23"
+    },
+    {
+      "name": "CGWebFramework",
+      "language": "PHP",
+      "homepage": "https://creamgod45.github.io/CGWebFramework/",
+      "created": "2026-08-17",
+      "pushed": "2026-12-23"
+    },
+    {
+      "name": "DynamicShop3",
+      "description": "Minecraft/ GUI admin shop with unique features. update support folia 26.3 support virustotal: https://www.virustotal.com/gui/file-analysis/ZGY5MzNiMmRmYzczNzg5ZTc2MDY3ODdiMjZiMTAxODk6MTc5Nzg3MjY3OQ==",
+      "language": "Java",
+      "homepage": "https://www.spigotmc.org/resources/65603/",
+      "fork": true,
+      "created": "2025-07-06",
       "pushed": "2026-12-22"
     },
     {
       "name": "CGInvisibleItemFrame",
       "description": "Fix errors about InvisibleItemFrame and PlotSquared",
       "language": "Java",
+      "created": "2021-09-01",
       "pushed": "2026-12-22"
     },
     {
-      "name": "DynamicShop3",
-      "description": "Minecraft/ GUI admin shop with unique features. update support folia 26.3",
-      "language": "Java",
+      "name": "MacSnow",
+      "description": "MacSnow is a lightweight holiday utility designed to bring a peaceful winter landscape directly to your macOS desktop. Inspired by classic vintage screen savers like xSnow but made for Apple Silicon Macs with swift.",
+      "language": "Swift",
       "fork": true,
-      "pushed": "2026-12-21"
+      "created": "2026-12-17",
+      "pushed": "2026-12-17"
     },
     {
       "name": "LanguageManage",
       "description": "Jetbrain 插件在地化語言管理系統，對於語言文本校對與管理一致化的工具插件",
       "language": "Kotlin",
-      "pushed": "2026-12-15"
+      "homepage": "https://plugins.jetbrains.com/plugin/32901-languagemanager",
+      "created": "2026-07-13",
+      "pushed": "2026-12-16"
     },
     {
       "name": "cgimager",
       "description": "測試範例專案實際開發的遇到的問題範例(分享檔案的文章網站)",
       "language": "Rust",
+      "created": "2026-12-09",
       "pushed": "2026-12-15"
     },
     {
       "name": "CGWebFrameworkRust-starter",
       "description": "優化對於 livewire 過重的請求結構，並且透過設計簡化請求的html過大問題還有需要進行 diff DOM Morphing 任務",
       "language": "Rust",
+      "homepage": "https://creamgod45.github.io/CGWebFrameworkRust-starter/",
+      "created": "2026-12-02",
       "pushed": "2026-12-14"
     },
     {
       "name": "BoarderLess",
       "description": "無邊際思考設計、創意發想",
       "language": "Kotlin",
+      "created": "2026-09-24",
       "pushed": "2026-12-14"
     },
     {
       "name": "tera",
       "description": "Rust Tera Template Markup Language PSI jetbrain IDE plugin; support laravel rust MiniJinja template",
       "language": "Kotlin",
+      "homepage": "https://plugins.jetbrains.com/plugin/35612-tera-template-studio?noRedirect=true",
       "fork": true,
+      "created": "2026-10-26",
       "pushed": "2026-12-08"
     },
     {
       "name": "FilesKmp",
       "description": "Kotlin multiplatform files manager",
       "language": "Kotlin",
+      "created": "2026-11-04",
       "pushed": "2026-12-07"
     },
     {
       "name": "CGWebFrameworkRust",
       "description": "CGWebFrameworkRust-starter 的參考實作 demo 案例將會顯示實際部署後的功能與效能專案評量",
       "language": "Rust",
-      "pushed": "2026-12-03"
+      "created": "2026-12-03",
+      "pushed": "2026-12-04"
+    },
+    {
+      "name": "filament-menu-builder",
+      "description": "Create and manage menu in your Filament app.",
+      "language": "PHP",
+      "fork": true,
+      "created": "2026-06-26",
+      "pushed": "2026-11-04"
     },
     {
       "name": "ConsoleApp",
       "description": "KMP 範例 UI",
       "language": "Kotlin",
+      "created": "2026-09-18",
       "pushed": "2026-09-24"
     },
     {
       "name": "FastAPI-ComsoleApp-example-api-server",
       "description": "範例 API 伺服器用於提供 faker 資料連絡",
       "language": "Python",
+      "created": "2026-09-23",
       "pushed": "2026-09-23"
     },
     {
       "name": "CGCloud",
       "language": "JavaScript",
+      "created": "2024-11-22",
       "pushed": "2026-08-24"
     },
     {
       "name": "webrtc",
       "description": "WEBRTC",
       "language": "JavaScript",
+      "homepage": "https://vps.bltn.cc:4433",
+      "created": "2024-05-01",
       "pushed": "2026-08-06"
     },
     {
+      "name": "filament-sticky-columns",
+      "description": "Sticky / frozen table columns for Filament v3, v4, and v5",
+      "fork": true,
+      "created": "2026-05-27",
+      "pushed": "2026-05-27"
+    },
+    {
       "name": "TeamChatUP-Wiki",
+      "created": "2026-04-03",
       "pushed": "2026-04-05"
     },
     {
       "name": "TeamChatUP-swift",
       "language": "Swift",
+      "created": "2026-03-23",
       "pushed": "2026-04-03"
     },
     {
       "name": "CGfastapi-model-example",
       "language": "Python",
+      "created": "2026-03-21",
       "pushed": "2026-03-21"
+    },
+    {
+      "name": "cli",
+      "description": "Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin, and more. Dynamically built from Google Discovery Service. Includes AI agent skills.",
+      "homepage": "https://developers.google.com/workspace",
+      "fork": true,
+      "created": "2026-03-12",
+      "pushed": "2026-03-11"
     },
     {
       "name": "github-app-pr-bot",
       "language": "TypeScript",
+      "created": "2026-01-09",
       "pushed": "2026-01-09"
     },
     {
       "name": "CGDownloader",
       "language": "C#",
+      "created": "2025-11-28",
       "pushed": "2025-11-28"
     },
     {
       "name": "JsonViewer",
       "description": "Website Json Viewer tool 支援 巢狀 json 文字解包、unicode 轉換、左右編輯器預覽、格式化",
       "language": "HTML",
+      "created": "2025-09-15",
       "pushed": "2025-09-15"
+    },
+    {
+      "name": "laifu",
+      "language": "CSS",
+      "fork": true,
+      "created": "2025-07-25",
+      "pushed": "2025-09-13"
+    },
+    {
+      "name": "CGCalendar",
+      "description": "Fork by Seelen UI Library",
+      "fork": true,
+      "created": "2025-07-04",
+      "pushed": "2025-07-04"
     },
     {
       "name": "NoteAPP",
       "description": "Design by InstantCoder Version 2.0.0 Author CreamGod45 儲存於本地 localstorage NoteAPP",
       "language": "TypeScript",
+      "homepage": "https://note.bltn.cc/",
+      "created": "2025-04-22",
       "pushed": "2025-04-23"
     },
     {
       "name": "CGLaravel",
       "description": "第一次學習 Laravel 框架新手上工",
       "language": "PHP",
+      "homepage": "https://blaetoan.cyou/",
+      "created": "2024-04-15",
       "pushed": "2024-12-02"
     },
     {
       "name": "TimeCalculate",
       "description": "計算消耗多少時間簡單程式",
       "language": "JavaScript",
-      "pushed": "2024-05-28"
+      "homepage": "https://creamgod45.github.io/TimeCalculate/",
+      "created": "2024-05-28",
+      "pushed": "2024-05-29"
     },
     {
       "name": "CGPHP",
       "description": "異想天開沒事幹寫的框架 跟 Java 結構類似",
       "language": "PHP",
+      "created": "2022-09-25",
       "pushed": "2024-05-18"
     },
     {
       "name": "CGRPGCore",
       "description": "RPG系統，Spigot Java 標準化類別庫。",
       "language": "Java",
+      "created": "2023-12-02",
       "pushed": "2023-12-18"
-    },
-    {
-      "name": "remoteWebServer",
-      "description": "遠端加載伺服器系統",
-      "language": "CSS",
-      "pushed": "2023-09-26"
     },
     {
       "name": "remoteWebClient",
       "description": "遠端加載頁面系統",
       "language": "CSS",
+      "created": "2023-09-26",
+      "pushed": "2023-09-26"
+    },
+    {
+      "name": "remoteWebServer",
+      "description": "遠端加載伺服器系統",
+      "language": "CSS",
+      "created": "2023-09-26",
       "pushed": "2023-09-26"
     },
     {
       "name": "CGRandomDrop",
       "description": "CGRandomDrop",
       "language": "Java",
+      "created": "2023-02-10",
       "pushed": "2023-02-10"
-    },
-    {
-      "name": "HAIYAA",
-      "description": "you see that",
-      "language": "HTML",
-      "pushed": "2023-02-07"
     },
     {
       "name": "CGSCRIPT",
       "description": "腳本語言系統(範例)",
       "language": "Java",
-      "pushed": "2023-02-06"
+      "created": "2023-02-07",
+      "pushed": "2023-02-07"
+    },
+    {
+      "name": "HAIYAA",
+      "description": "you see that",
+      "language": "HTML",
+      "created": "2020-10-14",
+      "pushed": "2023-02-07"
     },
     {
       "name": "ChatRoom_zeitfrei.tw",
       "description": "https://chat.zeitfrei.tw",
-      "pushed": "2022-09-18"
+      "created": "2022-07-01",
+      "pushed": "2022-09-19"
     },
     {
       "name": "CGCommandTOGui2",
       "description": "Minecraft 插件 用於把介面執行操作對象",
       "language": "Java",
+      "created": "2022-09-18",
       "pushed": "2022-09-18"
+    },
+    {
+      "name": "idea-l10n-zht",
+      "description": "中文語言包將為您的 IntelliJ IDEA, AppCode, CLion, DataGrip, GoLand, PyCharm, PhpStorm, RubyMine, 和WebStorm 帶來中文化的界面。",
+      "fork": true,
+      "created": "2022-01-26",
+      "pushed": "2022-01-26"
+    },
+    {
+      "name": "sf-symbols-online",
+      "description": "Online SF Symbols browser",
+      "fork": true,
+      "created": "2024-05-31",
+      "pushed": "2022-01-21"
     },
     {
       "name": "CGUtils",
       "description": "Minecraft Server utils features tools",
       "language": "Java",
+      "created": "2021-10-27",
       "pushed": "2021-10-27"
+    },
+    {
+      "name": "bStats-Metrics",
+      "description": "The different bStats Metrics classes",
+      "homepage": "https://bStats.org",
+      "fork": true,
+      "created": "2021-09-05",
+      "pushed": "2021-06-12"
     },
     {
       "name": "WTDB_PHP",
       "description": "Wireless two-dimensional barcode app",
+      "created": "2020-06-23",
       "pushed": "2021-04-14"
     },
     {
       "name": "php_screenshot",
       "language": "PHP",
+      "created": "2020-12-01",
       "pushed": "2020-12-01"
+    },
+    {
+      "name": "kkbox-oauth-example",
+      "language": "HTML",
+      "fork": true,
+      "created": "2020-11-27",
+      "pushed": "2020-11-27"
     },
     {
       "name": "project_system",
       "description": "專案討論系統",
       "language": "PHP",
+      "created": "2020-03-24",
       "pushed": "2020-04-17"
     },
     {
       "name": "skill-games",
       "description": "第41屆",
       "language": "PHP",
+      "created": "2019-12-09",
       "pushed": "2020-04-07"
     },
     {
       "name": "Java-Hello_World",
       "language": "Java",
+      "created": "2019-07-18",
       "pushed": "2020-02-08"
+    },
+    {
+      "name": "java-css",
+      "description": "Styling Java Swing GUIs with CSS",
+      "fork": true,
+      "created": "2024-03-10",
+      "pushed": "2020-01-04"
+    },
+    {
+      "name": "webhooks.js",
+      "description": "GitHub webhook events toolset for Node.js",
+      "fork": true,
+      "created": "2019-12-24",
+      "pushed": "2019-12-23"
+    },
+    {
+      "name": "cardboard",
+      "description": "Open source Cardboard SDK and samples",
+      "fork": true,
+      "created": "2019-11-11",
+      "pushed": "2019-11-07"
+    },
+    {
+      "name": "google-translate-php",
+      "description": "Free Google Translate API PHP Package. Translates totally free of charge.",
+      "fork": true,
+      "created": "2019-11-11",
+      "pushed": "2019-10-29"
+    },
+    {
+      "name": "Craft",
+      "description": "A simple Minecraft clone written in C using modern OpenGL (shaders).",
+      "language": "C",
+      "homepage": "http://www.michaelfogleman.com/craft/",
+      "fork": true,
+      "created": "2019-07-11",
+      "pushed": "2019-06-19"
     },
     {
       "name": "msjcraft",
       "description": "MaoShinaJe css public project",
       "language": "CSS",
+      "created": "2018-09-18",
       "pushed": "2019-05-01"
+    },
+    {
+      "name": "filemanager",
+      "description": "File manager in a single php file",
+      "language": "PHP",
+      "fork": true,
+      "created": "2019-04-12",
+      "pushed": "2019-04-12"
     },
     {
       "name": "Notification-js",
       "language": "JavaScript",
+      "homepage": "https://creamgod45.github.io/Notification-js/",
+      "created": "2019-02-26",
       "pushed": "2019-03-03"
+    },
+    {
+      "name": "md",
+      "description": "A markdown parser and compiler. Built for speed.",
+      "language": "JavaScript",
+      "fork": true,
+      "created": "2019-03-16",
+      "pushed": "2018-12-12"
     },
     {
       "name": "PHP-short-dissertation",
       "description": "PHP之動態網頁實作淺談",
       "language": "PHP",
+      "homepage": "https://creamgod45.github.io/PHP-short-dissertation/",
+      "created": "2018-10-06",
       "pushed": "2018-11-17"
+    },
+    {
+      "name": "initialize-css",
+      "description": "Initialize your base CSS styling with cross browser best practices. Available in CSS and configurable SASS (SCSS) format.",
+      "homepage": "http://jeroenoomsnl.github.io/initialize-css/",
+      "fork": true,
+      "created": "2020-01-26",
+      "pushed": "2018-05-31"
     }
   ]
 }
