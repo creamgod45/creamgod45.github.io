@@ -8,6 +8,15 @@
       "pushed": "2026-12-26"
     },
     {
+      "name": "DynamicShop3",
+      "description": "Minecraft/ GUI admin shop with unique features. update support folia 26.3 support virustotal: https://www.virustotal.com/gui/file-analysis/ZGY5MzNiMmRmYzczNzg5ZTc2MDY3ODdiMjZiMTAxODk6MTc5Nzg3MjY3OQ==",
+      "language": "Java",
+      "homepage": "https://www.spigotmc.org/resources/65603/",
+      "fork": true,
+      "created": "2025-07-06",
+      "pushed": "2026-12-26"
+    },
+    {
       "name": "MinetopiaVehicles",
       "description": "A realistic vehicle plugin for your Minecraft server!",
       "homepage": "https://mtvehicles.nl",
@@ -21,15 +30,6 @@
       "homepage": "https://creamgod45.github.io/CGWebFramework/",
       "created": "2026-08-17",
       "pushed": "2026-12-23"
-    },
-    {
-      "name": "DynamicShop3",
-      "description": "Minecraft/ GUI admin shop with unique features. update support folia 26.3 support virustotal: https://www.virustotal.com/gui/file-analysis/ZGY5MzNiMmRmYzczNzg5ZTc2MDY3ODdiMjZiMTAxODk6MTc5Nzg3MjY3OQ==",
-      "language": "Java",
-      "homepage": "https://www.spigotmc.org/resources/65603/",
-      "fork": true,
-      "created": "2025-07-06",
-      "pushed": "2026-12-22"
     },
     {
       "name": "CGInvisibleItemFrame",
