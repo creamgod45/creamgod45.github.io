@@ -4,10 +4,11 @@
     {
       "name": "MinetopiaVehicles",
       "description": "A realistic vehicle plugin for your Minecraft server!",
+      "language": "Java",
       "homepage": "https://mtvehicles.nl",
       "fork": true,
       "created": "2026-12-23",
-      "pushed": "2026-12-30"
+      "pushed": "2026-12-31"
     },
     {
       "name": "CGWebFramework",
